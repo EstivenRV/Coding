@@ -1,0 +1,42 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 10px 30px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  text-decoration: none;
+  color: inherit;
+}
+
+.btn-primary {
+  background: var(--accent, #185FA5);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  filter: brightness(1.06);
+  box-shadow: 0 10px 24px -8px color-mix(in oklab, var(--accent, #185FA5) 55%, transparent);
+  transform: translateY(-1px);
+}
+
+.btn-secondary {
+  background: #fff;
+  color: #1a1a1a;
+  border: 1.5px solid #dadbc4;
+}
+
+.btn-secondary:hover {
+  border-color: var(--accent, #185FA5);
+  background: #fafaf7;
+}
+
+.btn-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

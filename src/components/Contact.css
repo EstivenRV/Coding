@@ -1,0 +1,40 @@
+.contact {
+  padding: 96px 32px;
+  background: #f1efe8;
+}
+
+.contact-container {
+  max-width: 720px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-container h2 {
+  font-size: 40px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  margin: 0 0 34px;
+  color: #1a1a1a;
+}
+
+.contact-container .btn {
+  font-size: 18px;
+  padding: 17px 38px;
+}
+
+.contact-container p {
+  margin: 18px 0 0;
+  font-size: 14px;
+  color: #8a8880;
+}
+
+@media (max-width: 768px) {
+  .contact {
+    padding: 56px 20px;
+  }
+
+  .contact-container h2 {
+    font-size: 28px;
+  }
+}

@@ -1,0 +1,46 @@
+.project-modal-content {
+  max-width: 800px;
+}
+
+.modal-project-preview {
+  background: linear-gradient(135deg, #f0f4f8 0%, #f9f7f3 100%);
+  padding: 30px;
+  border-radius: 12px;
+  margin-bottom: 28px;
+  min-height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-project-info h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 16px;
+  color: #1a1a1a;
+  letter-spacing: -0.02em;
+}
+
+.modal-project-info p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #5f5e5a;
+  margin: 0 0 24px;
+}
+
+.modal-cta {
+  display: inline-block;
+  background: var(--accent, #185FA5);
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 14px 28px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: filter 0.2s ease, transform 0.15s ease;
+}
+
+.modal-cta:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
