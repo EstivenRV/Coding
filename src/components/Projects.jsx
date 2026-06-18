@@ -3,6 +3,9 @@ import { projects } from '../data/projects';
 import { Card } from './shared/Card';
 import { ProjectModal } from './ProjectModal';
 import './Projects.css';
+import  PantallaEbanisteria  from './PantallaEbanisteria';
+import PantallaApartamentos from './PantallaApartamentos';
+import PantallaChatIA from './PantallaChatIA';
 
 export function Projects() {
   const [selectedProject, setSelectedProject] = useState(null);
@@ -22,7 +25,11 @@ export function Projects() {
                 onClick={() => setSelectedProject(project)}
               >
                 <div className="project-preview" style={{ backgroundColor: project.preview === 'ai-chat' ? '#f8f9fa' : '#eef1f4' }}>
-                  <img src= {project.image} alt={project.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                  <div className="preview-content">
+                    {project.preview === 'ai-chat' && <AIChat />}
+                    {project.preview === 'apartments' && <ApartmentApp />}
+                    {project.preview === 'carpentry' && <CarpentryApp />}
+                  </div>
                 </div>
                 <div className="project-info">
                   <h3>{project.title}</h3>
@@ -40,4 +47,17 @@ export function Projects() {
       />
     </>
   );
+}
+
+// Preview components (simplified versions)
+function AIChat() {
+  return <PantallaChatIA/>;
+}
+
+function ApartmentApp() {
+  return <PantallaApartamentos/>;
+}
+
+function CarpentryApp() {
+  return <PantallaEbanisteria/>;
 }

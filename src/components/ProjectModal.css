@@ -1,46 +1,74 @@
 .project-modal-content {
-  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  width: 100%;
 }
 
+/* Preview en el modal: muestra el componente completo sin recortar */
 .modal-project-preview {
-  background: linear-gradient(135deg, #f0f4f8 0%, #f9f7f3 100%);
-  padding: 30px;
-  border-radius: 12px;
-  margin-bottom: 28px;
-  min-height: 250px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  background: #f5f5f5;
+  /* Sin aspect-ratio fijo — deja que el componente defina su altura */
+}
+
+.modal-project-info {
+  padding: 28px 28px 24px;
 }
 
 .modal-project-info h2 {
-  font-size: 28px;
+  font-size: 22px;
   font-weight: 700;
-  margin: 0 0 16px;
   color: #1a1a1a;
-  letter-spacing: -0.02em;
+  margin: 0 0 10px;
+  line-height: 1.3;
 }
 
 .modal-project-info p {
-  font-size: 16px;
+  font-size: 15px;
   line-height: 1.6;
   color: #5f5e5a;
-  margin: 0 0 24px;
+  margin: 0 0 20px;
 }
 
 .modal-cta {
   display: inline-block;
-  background: var(--accent, #185FA5);
+  background: #185FA5;
   color: #fff;
-  font-weight: 600;
-  font-size: 15px;
-  padding: 14px 28px;
-  border-radius: 10px;
   text-decoration: none;
-  transition: filter 0.2s ease, transform 0.15s ease;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s ease;
 }
 
 .modal-cta:hover {
-  filter: brightness(1.08);
-  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow: 0 10px 24px -8px color-mix(in oklab, var(--accent, #185FA5) 55%, transparent);
+  transform: translateY(-1px)
+}
+
+/* En pantallas más anchas, ponemos preview e info lado a lado */
+@media (min-width: 640px) {
+  .project-modal-content {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 28px;
+  }
+
+  .modal-project-preview {
+    flex: 0 0 300px;
+    margin: 0;
+  }
+
+  .modal-project-info {
+    flex: 1;
+    padding: 8px 0 0;
+  }
 }

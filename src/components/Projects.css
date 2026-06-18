@@ -34,27 +34,31 @@
   border-radius: 18px;
   overflow: hidden;
   background: #fff;
+  cursor: pointer;
+  transition: box-shadow 0.2s ease;
 }
 
+.project-card:hover {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.10);
+}
+
+/* El preview ocupa todo el ancho y tiene altura fija */
 .project-preview {
-  overflow: hidden;
+  width: 100%;
   aspect-ratio: 4 / 3;
+  overflow: hidden;
   display: flex;
   flex-direction: column;
-  gap: 13px;
-  padding: 20px;
-  font-family: Poppins, system-ui, sans-serif;
-  box-sizing: border-box;
-  
-
 }
 
-.preview-content {
+/* El wrapper ocupa todo el espacio del preview */
+.preview-scale-wrapper {
   width: 100%;
   height: 100%;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  overflow: hidden;
+  pointer-events: none;
 }
 
 .project-info {
@@ -73,10 +77,6 @@
   line-height: 1.55;
   color: #5f5e5a;
   margin: 0;
-}
-
-.project-card:hover .project-preview {
-  transform: scale(1.04);
 }
 
 @media (max-width: 768px) {
