@@ -10,6 +10,7 @@ export function Contact() {
           href="https://wa.me/573000000000" 
           variant="primary"
           icon={<WhatsAppIcon />}
+         
         >
           Empecemos hoy
         </Button>

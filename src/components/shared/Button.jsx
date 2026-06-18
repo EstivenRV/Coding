@@ -12,7 +12,7 @@ export function Button({
   
   if (href) {
     return (
-      <a href={href} className={baseClass}>
+      <a href={href} className={baseClass} target="_blank" rel="noopener noreferrer">
         {icon && <span className="btn-icon">{icon}</span>}
         {children}
       </a>

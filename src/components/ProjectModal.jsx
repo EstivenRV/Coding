@@ -18,7 +18,7 @@ export function ProjectModal({ project, onClose }) {
         <div className="modal-project-info">
           <h2>{project.title}</h2>
           <p>{project.description}</p>
-          <a href="#contacto" className="modal-cta">Empecemos con un proyecto similar →</a>
+          <a href="#contacto" className="modal-cta" onClick={onClose}>Empecemos con un proyecto similar →</a>
         </div>
       </div>
     </Modal>
