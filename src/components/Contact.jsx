@@ -7,7 +7,7 @@ export function Contact() {
       <div className="contact-container">
         <h2>¿Tienes una idea o un problema que resolver? Escríbenos.</h2>
         <Button 
-          href="https://wa.me/573000000000" 
+          href="https://wa.me/573145154834" 
           variant="primary"
           icon={<WhatsAppIcon />}
          
