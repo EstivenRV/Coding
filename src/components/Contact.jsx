@@ -1,16 +1,17 @@
-import { Button } from './shared/Button';
-import './Contact.css';
+import { Button } from "./shared/Button";
+import "./Contact.css";
 
 export function Contact() {
   return (
     <section id="contacto" className="contact">
       <div className="contact-container">
         <h2>¿Tienes una idea o un problema que resolver? Escríbenos.</h2>
-        <Button 
-          href="https://wa.me/573145154834" 
+        <Button
+          href="https://wa.me/573145154834"
           variant="primary"
+          target="_blank"
+          rel="noopener noreferrer"
           icon={<WhatsAppIcon />}
-         
         >
           Empecemos hoy
         </Button>
