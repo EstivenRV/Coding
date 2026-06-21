@@ -36,6 +36,7 @@
   padding: 8px 16px;
   border-radius: 999px;
   border: 1px solid #e6e3da;
+  max-width: 100%;
 }
 
 .badge-dot {
@@ -43,6 +44,7 @@
   height: 6px;
   border-radius: 50%;
   background: var(--accent, #185FA5);
+  flex-shrink: 0;
 }
 
 .hero-h1 {
@@ -76,10 +78,24 @@
   padding: 15px 30px;
 }
 
+/* Tablets (incluye iPad mini) */
+@media (max-width: 1024px) {
+  .hero {
+    padding-top: 96px; /* deja espacio extra para el navbar fijo */
+  }
+}
+
+/* Celulares */
 @media (max-width: 768px) {
   .hero {
-    padding: 48px 20px 52px;
+    padding: 88px 20px 52px; /* más espacio arriba para el navbar fijo */
     min-height: auto;
+  }
+
+  .hero-badge {
+    white-space: normal;     /* permite que el texto haga wrap */
+    text-align: left;
+    line-height: 1.4;
   }
 
   .hero-h1 {
@@ -97,5 +113,21 @@
 
   .hero-cta .btn {
     width: 100%;
+  }
+}
+
+/* Celulares chicos (iPhone SE y similares) */
+@media (max-width: 380px) {
+  .hero {
+    padding-top: 100px;
+  }
+
+  .hero-badge {
+    font-size: 12.5px;
+    padding: 8px 14px;
+  }
+
+  .hero-h1 {
+    font-size: 26px;
   }
 }
