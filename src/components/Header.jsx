@@ -15,7 +15,7 @@ export function Header() {
             <line x1="29.5" y1="30" x2="34.5" y2="30"></line>
             <path d="M25 40.5q7 5 14 0"></path>
           </svg>
-          <span>Coding JYE</span>
+          <span>Coding </span>
         </a>
         <nav className="nav">
           <a href="#servicios" className="nav-link">Servicios</a>

@@ -6,6 +6,10 @@ export function Contact() {
     <section id="contacto" className="contact">
       <div className="contact-container">
         <h2>¿Tienes una idea o un problema que resolver? Escríbenos.</h2>
+        <p className="contact-offer">
+          ¿Es tu primer proyecto con nosotros? Obtén un 30% de descuento o una
+          asesoría gratis.
+        </p>
         <Button
           href="https://wa.me/573145154834"
           variant="primary"
