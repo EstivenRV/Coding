@@ -16,7 +16,7 @@ export function Footer() {
                 <line x1="29.5" y1="30" x2="34.5" y2="30"></line>
                 <path d="M25 40.5q7 5 14 0"></path>
               </svg>
-              <span>Coding JYE</span>
+              <span>Coding</span>
             </div>
             <p>Soluciones tecnológicas para tu negocio.</p>
           </div>
@@ -26,7 +26,7 @@ export function Footer() {
               <h4>Contacto</h4>
               <ul>
                 <li><a href="https://wa.me/573145154834" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
-                <li><a href="mailto:codingjye@gmail.com">codingjye@gmail.com</a></li>
+                <li><a href="mailto:coding@gmail.com">coding@gmail.com</a></li>
               </ul>
             </div>
 
@@ -42,7 +42,7 @@ export function Footer() {
         </div>
 
         <div className="footer-bottom">
-          © 2026 Coding JYE.
+          © 2026 Coding.
         </div>
       </div>
     </footer>
