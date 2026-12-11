@@ -7,7 +7,7 @@ export function Contact() {
       <div className="contact-container">
         <h2>¿Tienes una idea o un problema que resolver? Escríbenos.</h2>
         <p className="contact-offer">
-          ¿Es tu primer proyecto con nosotros? Obtén un 30% de descuento o una
+          ¿Es tu primer proyecto con nosotros? Disfruta de una
           asesoría gratis.
         </p>
         <Button
